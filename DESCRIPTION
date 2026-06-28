@@ -31,3 +31,5 @@ Suggests:
     gtools
 Depends: 
     R (>= 3.5)
+URL: https://github.com/ywu6888/GGMNIRA
+BugReports: https://github.com/ywu6888/GGMNIRA/issues
