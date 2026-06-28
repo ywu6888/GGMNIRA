@@ -1,0 +1,33 @@
+Package: GGMNIRA
+Type: Package
+Title: Gaussian Graphical Model NodeIdentifyR Algorithm
+Version: 0.1.0
+Authors@R: person(given = "Yiming",
+                  family = "Wu",
+                  email = "ywu6888@gmail.com",
+                  role = c("aut", "cre"))
+Description: Provides functions for implementing the Gaussian Graphical
+    Model NodeIdentifyR Algorithm. The package computes
+    Kullback-Leibler divergence values for simulated node manipulations,
+    extracts compact result tables, visualizes manipulation effects, and
+    evaluates the stability and statistical uncertainty of KL divergence
+    estimates using bootstrap procedures.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.2
+LazyData: true
+Imports:
+    bootnet,
+    ggplot2,
+    parallel,
+    pbapply,
+    qgraph,
+    rlang,
+    snow,
+    stats,
+    utils
+Suggests:
+    gtools
+Depends: 
+    R (>= 3.5)
